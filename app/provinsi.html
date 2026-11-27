@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Penjelajah Provinsi — NERACA: 10 provinsi terpadat penduduknya, 2024</title>
+<meta name="description" content="Cari, urutkan, dan bandingkan provinsi di Indonesia: Jawa Barat 50,35 juta jiwa, DKI Jakarta 16.165 jiwa/km². Data BPS 2024.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23b3271e'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' font-weight='bold' fill='%23fdfaf3' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body data-page="provinces">
+<div class="wrap">
+  <div class="dateline"><span>Jakarta</span><span>Jumat, 28 November 2026</span><span>Edisi No. 001 · Gratis</span></div>
+  <header class="masthead">
+    <h1>NERACA<span class="dot">.</span></h1>
+    <p class="tagline">Koran Angka Indonesia — negeri ini, dihitung dengan jujur.</p>
+  </header>
+  <nav class="mainnav" aria-label="Navigasi utama">
+    <a href="index.html">Beranda</a>
+    <a href="provinsi.html" aria-current="page">Provinsi</a>
+    <a href="ekonomi.html">Ekonomi</a>
+    <a href="sumber.html">Sumber &amp; Metode</a>
+  </nav>
+
+  <main>
+    <section class="block" aria-labelledby="judul">
+      <p class="kicker">Penjelajah Provinsi</p>
+      <h3 id="judul" style="font-size:clamp(30px,5vw,44px)">Sepuluh provinsi terpadat penduduknya</h3>
+      <p class="deck">Daftar ini memuat 10 provinsi dengan penduduk terbanyak menurut BPS, 2024 — itulah provinsi yang datanya diterbitkan dan terverifikasi. Cari namanya, urutkan sesukamu, lalu bandingkan dua provinsi di bawah. Pangsa dihitung dari penduduk nasional 281,6 juta jiwa.</p>
+      <div class="controls">
+        <label for="prov-search">Cari provinsi</label>
+        <input type="search" id="prov-search" placeholder="Ketik nama provinsi, mis. Banten" autocomplete="off">
+        <label for="prov-sort">Urutkan</label>
+        <select id="prov-sort">
+          <option value="pop">Penduduk terbanyak</option>
+          <option value="name">Nama A–Z</option>
+          <option value="density">Paling padat (jiwa/km²)</option>
+        </select>
+      </div>
+      <ul class="prov-list" id="prov-list"></ul>
+      <p class="empty" id="prov-empty" hidden>Tidak ada provinsi yang cocok dengan pencarian itu. Coba nama lain — daftar ini memuat 10 provinsi terpadat penduduknya, 2024.</p>
+      <p class="src-note">Sumber: BPS, 2024. Kepadatan hanya ditampilkan untuk provinsi yang BPS menerbitkannya (DKI Jakarta 16.165; Jawa Barat 1.359; Banten 1.329; Jawa Tengah 1.104; Jawa Timur 870 jiwa/km²).</p>
+    </section>
+
+    <section class="block" id="banding" aria-labelledby="judul-banding">
+      <h3 id="judul-banding">Bandingkan dua provinsi</h3>
+      <p class="deck">Pilih dua provinsi — perbandingannya dihitung langsung dari data BPS 2024.</p>
+      <div class="controls">
+        <label for="cmp-a">Provinsi pertama</label>
+        <select id="cmp-a"></select>
+        <label for="cmp-b">Provinsi kedua</label>
+        <select id="cmp-b"></select>
+      </div>
+      <div class="compare" id="cmp-out" aria-live="polite"></div>
+      <p class="src-note">Sumber: BPS, 2024. Selisih dan kelipatan dihitung dari jumlah penduduk kedua provinsi.</p>
+    </section>
+
+    <section class="block" aria-labelledby="judul-padat">
+      <h3 id="judul-padat">Provinsi paling padat: Jakarta bukan main</h3>
+      <p class="deck">DKI Jakarta dihuni 10,68 juta jiwa di lahan yang sempit: 16.165 jiwa per kilometer persegi — lebih dari sebelas kali lipat Jawa Barat. Kepadatan inilah yang membuat harga tanah, macet, dan banjir Jakarta menjadi soal angka, bukan sekadar soal rasa.</p>
+      <ul class="prov-list">
+        <li><span class="rank">1</span><span><span class="p-name">DKI Jakarta</span><br><span class="p-meta">10,68 juta jiwa</span></span><span class="p-pop">16.165<small>jiwa/km² · 2024</small></span><span class="bar-track" aria-hidden="true"><span class="bar-fill" style="display:block;width:100%"></span></span></li>
+        <li><span class="rank">2</span><span><span class="p-name">Jawa Barat</span><br><span class="p-meta">50,35 juta jiwa</span></span><span class="p-pop">1.359<small>jiwa/km² · 2024</small></span><span class="bar-track" aria-hidden="true"><span class="bar-fill" style="display:block;width:8.4%"></span></span></li>
+        <li><span class="rank">3</span><span><span class="p-name">Banten</span><br><span class="p-meta">12,43 juta jiwa</span></span><span class="p-pop">1.329<small>jiwa/km² · 2024</small></span><span class="bar-track" aria-hidden="true"><span class="bar-fill" style="display:block;width:8.2%"></span></span></li>
+        <li><span class="rank">4</span><span><span class="p-name">Jawa Tengah</span><br><span class="p-meta">37,89 juta jiwa</span></span><span class="p-pop">1.104<small>jiwa/km² · 2024</small></span><span class="bar-track" aria-hidden="true"><span class="bar-fill" style="display:block;width:6.8%"></span></span></li>
+        <li><span class="rank">5</span><span><span class="p-name">Jawa Timur</span><br><span class="p-meta">41,81 juta jiwa</span></span><span class="p-pop">870<small>jiwa/km² · 2024</small></span><span class="bar-track" aria-hidden="true"><span class="bar-fill" style="display:block;width:5.4%"></span></span></li>
+      </ul>
+      <p class="src-note">Sumber: BPS, 2024.</p>
+    </section>
+  </main>
+
+  <footer class="site">
+    <p class="f-name">NERACA<span style="color:var(--red)">.</span></p>
+    <p>Koran Angka Indonesia. Semua angka di situs ini berasal dari publikasi resmi BPS dan Dukcapil Kemendagri, dan tiap angka mencantumkan sumber serta tahunnya.</p>
+    <nav aria-label="Navigasi kaki"><a href="index.html">Beranda</a><a href="provinsi.html">Provinsi</a><a href="ekonomi.html">Ekonomi</a><a href="sumber.html">Sumber &amp; Metode</a></nav>
+  </footer>
+</div>
+</body>
+</html>

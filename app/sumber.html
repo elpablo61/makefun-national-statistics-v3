@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sumber &amp; Metode — NERACA: tiap angka, sumber dan tahunnya</title>
+<meta name="description" content="Daftar lengkap angka di NERACA: nilai, sumber (BPS / Dukcapil Kemendagri), tahun, dan definisi. Termasuk angka yang sengaja tidak kami tampilkan.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23b3271e'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' font-weight='bold' fill='%23fdfaf3' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body data-page="sources">
+<div class="wrap">
+  <div class="dateline"><span>Jakarta</span><span>Jumat, 28 November 2026</span><span>Edisi No. 001 · Gratis</span></div>
+  <header class="masthead">
+    <h1>NERACA<span class="dot">.</span></h1>
+    <p class="tagline">Koran Angka Indonesia — negeri ini, dihitung dengan jujur.</p>
+  </header>
+  <nav class="mainnav" aria-label="Navigasi utama">
+    <a href="index.html">Beranda</a>
+    <a href="provinsi.html">Provinsi</a>
+    <a href="ekonomi.html">Ekonomi</a>
+    <a href="sumber.html" aria-current="page">Sumber &amp; Metode</a>
+  </nav>
+
+  <main>
+    <section class="block" aria-labelledby="judul">
+      <p class="kicker">Sumber &amp; Metode</p>
+      <h3 id="judul" style="font-size:clamp(30px,5vw,44px)">Tiap angka, sumber dan tahunnya</h3>
+      <p class="deck">Angka tanpa sumber adalah opini. Di bawah ini seluruh angka yang dipakai situs ini — nilai, sumber, tahun rilis, dan definisi singkatnya. Saring berdasarkan topik.</p>
+      <div class="controls filter-row">
+        <label for="src-filter">Topik</label>
+        <select id="src-filter">
+          <option value="semua">Semua topik</option>
+          <option value="penduduk">Penduduk</option>
+          <option value="ekonomi">Ekonomi</option>
+          <option value="tenaga-kerja">Tenaga kerja</option>
+          <option value="kemiskinan">Kemiskinan</option>
+        </select>
+        <span class="src-note" id="src-count" aria-live="polite"></span>
+      </div>
+      <table class="sources">
+        <thead><tr><th>Angka</th><th>Nilai</th><th>Sumber</th><th>Tahun</th><th>Definisi / catatan</th></tr></thead>
+        <tbody id="src-body"></tbody>
+      </table>
+    </section>
+
+    <section class="block" aria-labelledby="judul-tidak">
+      <h3 id="judul-tidak">Yang sengaja tidak kami tampilkan</h3>
+      <div class="story">
+        <p>Dua angka yang sering dicari — <strong>Indeks Pembangunan Manusia (IPM) nasional 2024</strong> dan <strong>PDB per provinsi</strong> — tidak ada di situs ini, karena nilainya belum terverifikasi dari publikasi resmi saat situs ini disusun. Menampilkan angka yang belum pasti lebih buruk daripada mengaku tidak tahu.</p>
+        <p>Yang kami tampilkan hanyalah angka yang sumber dan tahunnya bisa kami tulis di tabel atas. Kalau suatu angka tidak ada sumbernya di sana, angka itu tidak ada di situs ini.</p>
+      </div>
+      <p class="src-note">Sumber data: Badan Pusat Statistik (bps.go.id) dan Direktorat Jenderal Kependudukan dan Pencatatan Sipil, Kementerian Dalam Negeri. Situs ini tidak berafiliasi dengan BPS maupun Kemendagri; NERACA adalah publikasi independen.</p>
+    </section>
+  </main>
+
+  <footer class="site">
+    <p class="f-name">NERACA<span style="color:var(--red)">.</span></p>
+    <p>Koran Angka Indonesia. Semua angka di situs ini berasal dari publikasi resmi BPS dan Dukcapil Kemendagri, dan tiap angka mencantumkan sumber serta tahunnya.</p>
+    <nav aria-label="Navigasi kaki"><a href="index.html">Beranda</a><a href="provinsi.html">Provinsi</a><a href="ekonomi.html">Ekonomi</a><a href="sumber.html">Sumber &amp; Metode</a></nav>
+  </footer>
+</div>
+</body>
+</html>
